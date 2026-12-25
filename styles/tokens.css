@@ -1,0 +1,54 @@
+/* Design tokens for Don't Board Me Pet Sitting.
+ * Exposed to Tailwind v4 utilities via @theme and kept as CSS custom properties
+ * matching the project's existing stylesheet references.
+ */
+
+@theme {
+  /* Fonts */
+  --font-display: "Bayon", sans-serif;
+  --font-sans: "Neue Montreal", sans-serif;
+
+  /* Brand palette */
+  --color-red: #e33529;
+  --color-red-bright: #e93225;
+  --color-red-dark: #a02b22;
+
+  --color-blue: #2b6786;
+  --color-blue-dark: #124e6d;
+  --color-blue-muted: #5b93b0;
+  --color-blue-light: #afd8fb;
+
+  --color-yellow: #fff500;
+  --color-yellow-dark: #dcc060;
+  --color-yellow-deep: #cfae3d;
+  --color-yellow-olive: #a7a238;
+
+  --color-pink: #f3c3cb;
+  --color-pink-light: #f4ced3;
+  --color-pink-soft: #f6d2d8;
+  --color-pink-dark: #f0b5be;
+
+  --color-purple-light: #e6dfe7;
+  --color-purple-soft: #ead9ec;
+  --color-purple-mid: #eacdef;
+  --color-purple-deep: #d8b3df;
+
+  --color-brown: #854720;
+  --color-brown-light: #925026;
+  --color-brown-dark: #693413;
+
+  --color-cream: #fcfcf7;
+  --color-surface: #f6f6ed;
+  --color-surface-alt: #f3f3e9;
+  --color-surface-warm: #f4f4ea;
+  --color-surface-muted: #ede2e2;
+  --color-offwhite: #f3f3f3;
+
+  /* Motion */
+  --ease-brand: cubic-bezier(0.24, 1, 0.36, 1);
+
+  /* Layers */
+  --z-header: 500;
+  --z-modal: 510;
+  --z-preloader: 1000;
+}

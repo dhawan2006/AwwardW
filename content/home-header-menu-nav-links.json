@@ -1,0 +1,22 @@
+[
+  {
+    "link": "/pricing",
+    "label": " pricing "
+  },
+  {
+    "link": "/about-us",
+    "label": " about us "
+  },
+  {
+    "link": "/services",
+    "label": " services "
+  },
+  {
+    "link": "/blog",
+    "label": " blog "
+  },
+  {
+    "link": "/contacts",
+    "label": " contacts "
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "link": "/about-us",
+    "description": "about us"
+  },
+  {
+    "link": "/services",
+    "description": "services"
+  },
+  {
+    "link": "/blog",
+    "description": "blog"
+  },
+  {
+    "link": "/contacts",
+    "description": "contacts"
+  }
+]

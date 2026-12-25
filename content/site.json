@@ -1,0 +1,58 @@
+{
+  "brand": {
+    "name": "Don't Board Me",
+    "tagline": "Your Trusted In-Home Pet Care Companions!",
+    "location": "San Diego-Carlsbad, CA Metropolitan Area",
+    "email": "ayvamail@gmail.com",
+    "phone": "858-449-2691",
+    "instagramHandle": "@don’tboardme",
+    "copyright": "© 2026 don’t board me. All rights reserved"
+  },
+  "socials": {
+    "instagram": "https://www.instagram.com/dhawan.laksh/",
+    "tiktok": "https://www.instagram.com/dhawan.laksh/",
+    "facebook": "https://www.instagram.com/dhawan.laksh/",
+    "whatsapp": "https://www.instagram.com/dhawan.laksh/"
+  },
+  "navigation": [
+    { "label": "pricing", "href": "/pricing" },
+    { "label": "about us", "href": "/about-us" },
+    { "label": "services", "href": "/services" },
+    { "label": "blog", "href": "/blog" },
+    { "label": "contacts", "href": "/contacts" }
+  ],
+  "footerLegal": [
+    { "label": "privacy policy", "href": "/privacy-policy" },
+    { "label": "terms of use", "href": "/terms-of-use" },
+    { "label": "faq", "href": "/faq" }
+  ],
+  "cta": {
+    "label": "book now",
+    "mobileLabel": "book",
+    "href": "/book-now"
+  },
+  "services": [
+    { "id": 1, "title": "dog walking", "image": "/page-our-services/slide1.png" },
+    { "id": 2, "title": "pet visits", "image": "/page-our-services/slide2.png" },
+    { "id": 3, "title": "overnight care", "image": "/page-our-services/slide3.png" }
+  ],
+  "pages": {
+    "home": {
+      "title": "Main",
+      "description": "We specialize in providing reliable, compassionate, and personalized in-home pet care services tailored to meet the unique needs of your furry friends.",
+      "heroTitle": "LAKSH DHAWAN PORTFOLIO",
+      "heroDetails": "Here at Don't Board Me Pet Sitting, we understand that your pets are just as much a member of your family as, well, you are!"
+    },
+    "pricing": {
+      "title": "Prices",
+      "description": "We specialize in providing reliable, compassionate, and personalized in-home pet care services tailored to meet the unique needs of your furry friends.",
+      "heading": "The more your pet walks,",
+      "subheading": "the more the price drops!"
+    },
+    "blog": {
+      "title": "Blog",
+      "description": "You love your dog. They are as much a part of your family as, well, you are!",
+      "heading": "don’t board me blog"
+    }
+  }
+}
